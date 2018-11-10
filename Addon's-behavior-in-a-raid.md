@@ -1,0 +1,1 @@
+This addon is automatically starts tracking fails after encounter starts, and automatically stops tracking after encounter ends or maximum deaths tracked or external command used. If there are several RL's or officers with enabled addon main person should use macro at pull for block other officers to fee raiders.
